@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-nat-gateway/test
+module github.com/michaelbrister/terraform-azurerm-nat-gateway/test
 
 go 1.26.0
 
